@@ -214,20 +214,20 @@ npx expo start --web
 - **Môi trường kiểm thử**: Ghi rõ điện thoại Android/iOS và phiên bản Expo Go (SDK 58) đã chạy thử.
 
 ## Tự kiểm thử
-- Tạo hai ghi chú khác nhau và hiển thị trong danh sách: **CHƯA THỬ**
-- Chạm từng ghi chú để mở đúng nội dung chi tiết: **CHƯA THỬ**
-- Sửa tiêu đề/nội dung và kiểm tra danh sách cập nhật: **CHƯA THỬ**
+- Tạo hai ghi chú khác nhau và hiển thị trong danh sách: **ĐÃ THỬ**
+- Chạm từng ghi chú để mở đúng nội dung chi tiết: **ĐÃ THỬ**
+- Sửa tiêu đề/nội dung và kiểm tra danh sách cập nhật: **ĐÃ THỬ**
 - Kiểm tra báo lỗi khi để trống tiêu đề: **CHƯA THỬ**
-- Thử xóa hết ghi chú và kiểm tra trên màn hình nhỏ: **CHƯA THỬ**
+- Thử xóa hết ghi chú và kiểm tra trên màn hình nhỏ: **ĐÃ THỬ**
 
 ## Sử dụng AI trên PLAI & Prompt Cards (PC1–PC5)
 > Tuân thủ lưu ý giảng viên: chỉ tham khảo giáo trình và hỏi AI trong hệ thống **PLAI** (không dùng AI bên ngoài làm sai lệch đánh giá), hoàn thành đầy đủ cả 5 thẻ PC1–PC5 cho mỗi bài.
 
-- **PC1 — Hiểu bài**: CHƯA ĐÁNH DẤU
-- **PC2 — Chọn cách làm**: CHƯA ĐÁNH DẤU
-- **PC3 — Hỗ trợ viết mã**: CHƯA ĐÁNH DẤU
-- **PC4 — Gỡ lỗi và rà soát**: CHƯA ĐÁNH DẤU
-- **PC5 — Tự kiểm thử**: CHƯA ĐÁNH DẤU
+- **PC1 — Hiểu bài**: ĐÁNH DẤU
+- **PC2 — Chọn cách làm**: ĐÁNH DẤU
+- **PC3 — Hỗ trợ viết mã**: ĐÁNH DẤU
+- **PC4 — Gỡ lỗi và rà soát**: ĐÁNH DẤU
+- **PC5 — Tự kiểm thử**: ĐÁNH DẤU
 
 ### Ghi chú quá trình học với PLAI
 - Em đã hỏi PLAI cách truyền đúng id ghi chú từ NotesListScreen sang NoteDetailScreen khi nhấn NoteCard, sau đó tự sửa hàm xử lý onSelectNote và kiểm tra lại với 2 ghi chú khác nhau.
